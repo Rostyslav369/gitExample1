@@ -20,7 +20,7 @@ class Bookstore {
                 }
                 case 2 -> {
                     if (books.isEmpty()) {
-                        System.out.println("No books to delete.");
+                        System.out.println("No books to delete!");
                         break;
                     }
                     for (int i = 0; i < books.size(); i++)
